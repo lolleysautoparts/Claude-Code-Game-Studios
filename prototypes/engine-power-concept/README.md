@@ -7,6 +7,8 @@
 
 Rewrite this for Unreal; do not import it. Put `engines.json`'s values in a data table.
 
+**Newer version:** `power_model_v2.py` adds turbo flow, spool, fuel, knock and strength limits (33 checks pass, 5 fail). See `design/master-plan/09-power-model-results.md`.
+
 ## How it works
 1. Air per minute = displacement x rpm/2 x volumetric efficiency (VE) x charge density. VE is fitted per engine from its factory peak power and torque.
 2. Boost raises density. Compressing heats the air (turbo 72% efficient, supercharger 60%); an intercooler removes 70% of that heat.

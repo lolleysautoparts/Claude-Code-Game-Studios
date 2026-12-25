@@ -13,6 +13,8 @@
 
 > I want you to find a bunch of different popular engine models and try to find 1:1 models of each one. Also add a program where I can make custom turbo/supercharger kits for each car. I want to be able to make my own exhaust and intercooler piping however I want. I also want to have realistic engine control so if I add a turbo it will increase power. Just find a bunch of popular engine models and do research to model each one. Take key features and mechanics from the game mechanic simulator.
 
+> I want you to use a swarm of agents to plan out the games progression and any thing else you can think of. Be ambitious.
+
 **Pitch:** Start with an empty one-car garage and a little cash, and build it into your dream garage while you build real cars part by part, down to the turbo kit and piping you designed.
 
 **Genre:** garage builder and car-mechanic sim
@@ -85,5 +87,7 @@
 **Who it's for / what they feel:** the owner, playing for fun: pride in a garage and cars that are entirely theirs.
 
 **Platform:** Unreal Engine on the owner's PC. Installed version not yet known; the editor connection needs 5.8 or later.
+
+**Full plan:** `design/master-plan/README.md` (replaces the build order above where they differ)
 
 **Related:** `design/model-sources.md` · `docs/unreal-pc-setup.md` · `prototypes/engine-power-concept/README.md`
