@@ -1,0 +1,11 @@
+{
+  "_schema": "See README.md. displacement_l is air swept per 2 crank revolutions (13B-REW: 1.308 L x 2). boost_assumed: true means stock_boost_psi was NOT confirmed by a source.",
+  "2JZ-GE":     {"displacement_l": 2.997, "compression": 10.0, "stock_boost_psi": 0,  "hp": [220, 5800], "torque_lbft": [210, 4800], "redline": 6800, "car": "MK4 Supra (non-turbo)"},
+  "2JZ-GTE":    {"displacement_l": 2.997, "compression": 8.5,  "stock_boost_psi": 11, "boost_assumed": true, "hp": [320, 5600], "torque_lbft": [315, 4000], "redline": 6800, "car": "MK4 Supra Turbo (US)"},
+  "13B-REW":    {"displacement_l": 2.616, "compression": 9.0,  "stock_boost_psi": 10, "boost_assumed": true, "hp": [255, 6500], "torque_lbft": [217, 5000], "redline": 8000, "car": "FD RX-7"},
+  "F20C":       {"displacement_l": 1.997, "compression": 11.0, "stock_boost_psi": 0,  "hp": [240, 8300], "torque_lbft": [153, 7500], "redline": 8800, "car": "S2000 (US AP1)"},
+  "D16Y8":      {"displacement_l": 1.590, "compression": 9.6,  "stock_boost_psi": 0,  "hp": [127, 6600], "torque_lbft": [107, 5500], "redline": 7200, "car": "6th gen Civic"},
+  "B16B":       {"displacement_l": 1.595, "compression": 10.8, "stock_boost_psi": 0,  "hp": [185, 8200], "torque_lbft": [118, 7500], "redline": 8400, "car": "Civic Type R EK9"},
+  "Ranger 4.0": {"displacement_l": 4.015, "compression": 9.7,  "stock_boost_psi": 0,  "hp": [207, 5250], "torque_lbft": [238, 3000], "redline": 6000, "car": "2008 Ranger 4.0 SOHC V6"},
+  "Ranger 2.3": {"displacement_l": 2.260, "compression": 9.7,  "stock_boost_psi": 0,  "hp": [143, 5250], "torque_lbft": [154, 3750], "redline": 6500, "car": "2008 Ranger 2.3 I4"}
+}
